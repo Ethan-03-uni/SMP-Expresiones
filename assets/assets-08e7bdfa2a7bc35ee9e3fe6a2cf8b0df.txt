@@ -1,0 +1,11 @@
+default.fnt
+default.png
+font.fnt
+font.png
+fonts/Montserrat-Bold.ttf
+libgdx.png
+palabras.txt
+pixel.png
+uiskin.atlas
+uiskin.json
+uiskin.png
